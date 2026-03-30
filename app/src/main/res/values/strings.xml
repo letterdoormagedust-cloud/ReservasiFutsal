@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Reservasi Futsal</string>
+    <string name="title_home">Beranda</string>
+    <string name="title_jadwal">Cek Jadwal</string>
+    <string name="title_riwayat">Riwayat</string>
+    <string name="title_profil">Profil</string>
+</resources>
