@@ -17,6 +17,16 @@
         android:title="@string/title_riwayat" />
 
     <item
+        android:id="@+id/navigation_staff"
+        android:icon="@drawable/ic_dashboard_black_24dp"
+        android:title="@string/title_staff" />
+
+    <item
+        android:id="@+id/navigation_admin"
+        android:icon="@drawable/ic_dashboard_black_24dp"
+        android:title="@string/title_admin" />
+
+    <item
         android:id="@+id/navigation_profil"
         android:icon="@drawable/ic_notifications_black_24dp"
         android:title="@string/title_profil" />

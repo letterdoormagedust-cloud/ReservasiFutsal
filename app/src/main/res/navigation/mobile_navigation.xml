@@ -3,7 +3,13 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/mobile_navigation"
-    app:startDestination="@+id/navigation_home">
+    app:startDestination="@+id/navigation_login">
+
+    <fragment
+        android:id="@+id/navigation_login"
+        android:name="com.example.reservasifutsal.ui.login.LoginFragment"
+        android:label="@string/title_login"
+        tools:layout="@layout/fragment_login" />
 
     <fragment
         android:id="@+id/navigation_home"
@@ -24,8 +30,52 @@
         tools:layout="@layout/fragment_riwayat" />
 
     <fragment
+        android:id="@+id/navigation_admin"
+        android:name="com.example.reservasifutsal.ui.admin.AdminFragment"
+        android:label="@string/title_admin"
+        tools:layout="@layout/fragment_admin">
+        <action
+            android:id="@+id/action_navigation_admin_to_crudMenuFragment"
+            app:destination="@+id/crudMenuFragment" />
+        <action
+            android:id="@+id/action_navigation_admin_to_laporanFragment"
+            app:destination="@+id/laporanFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/laporanFragment"
+        android:name="com.example.reservasifutsal.ui.admin.LaporanFragment"
+        android:label="Laporan Keuangan"
+        tools:layout="@layout/fragment_laporan" />
+
+    <fragment
+        android:id="@+id/navigation_staff"
+        android:name="com.example.reservasifutsal.ui.staff.StaffFragment"
+        android:label="@string/title_staff"
+        tools:layout="@layout/fragment_staff">
+        <action
+            android:id="@+id/action_navigation_staff_to_crudMenuFragment"
+            app:destination="@+id/crudMenuFragment" />
+        <action
+            android:id="@+id/action_navigation_staff_to_tambahBookingFragment"
+            app:destination="@+id/tambahBookingFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/tambahBookingFragment"
+        android:name="com.example.reservasifutsal.ui.staff.TambahBookingFragment"
+        android:label="Tambah Booking Manual"
+        tools:layout="@layout/fragment_tambah_booking" />
+
+    <fragment
         android:id="@+id/navigation_profil"
         android:name="com.example.reservasifutsal.ui.profil.ProfilFragment"
         android:label="@string/title_profil"
         tools:layout="@layout/fragment_profil" />
+
+    <fragment
+        android:id="@+id/crudMenuFragment"
+        android:name="com.example.reservasifutsal.ui.admin.CrudMenuFragment"
+        android:label="Menu CRUD"
+        tools:layout="@layout/fragment_crud_menu" />
 </navigation>

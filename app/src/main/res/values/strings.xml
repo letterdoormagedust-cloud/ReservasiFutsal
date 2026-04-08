@@ -1,7 +1,40 @@
 <resources>
     <string name="app_name">Reservasi Futsal</string>
     <string name="title_home">Beranda</string>
+    <string name="title_login">Login</string>
     <string name="title_jadwal">Cek Jadwal</string>
     <string name="title_riwayat">Riwayat</string>
+    <string name="title_admin">Admin Panel</string>
+    <string name="title_staff">Staff Panel</string>
     <string name="title_profil">Profil</string>
+    
+    <string name="label_manage_fields">Kelola Lapangan</string>
+    <string name="label_manage_timeslots">Kelola Jadwal/Slot</string>
+    <string name="label_manage_payments">Kelola Pembayaran</string>
+    <string name="label_manage_reviews">Kelola Review</string>
+    <string name="crud_read_list">Read: List Data</string>
+    <string name="crud_read_detail">Read: Detail Data</string>
+    <string name="crud_create">Create: Tambah Data</string>
+    <string name="crud_update">Update: Edit Data</string>
+    <string name="crud_delete">Delete: Hapus Data</string>
+
+    <string name="login_title">Login Reservasi Futsal</string>
+    <string name="login_subtitle">Masuk untuk memulai sesi</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_name_hint">Nama (opsional)</string>
+    <string name="login_base_url_hint">Base URL API</string>
+    <string name="login_button">Login</string>
+    <string name="login_email_required">Email wajib diisi</string>
+    <string name="login_base_url_required">Base URL wajib diisi</string>
+    <string name="login_success_with_role">Login berhasil sebagai %1$s</string>
+
+    <string name="profile_title">Profil Pengguna</string>
+    <string name="profile_name">Nama: %1$s</string>
+    <string name="profile_email">Email: %1$s</string>
+    <string name="profile_role">Role: %1$s</string>
+    <string name="profile_name_placeholder">Nama:</string>
+    <string name="profile_email_placeholder">Email:</string>
+    <string name="profile_role_placeholder">Role:</string>
+    <string name="logout_button">Logout</string>
+    <string name="admin_access_denied">Akses ditolak</string>
 </resources>
